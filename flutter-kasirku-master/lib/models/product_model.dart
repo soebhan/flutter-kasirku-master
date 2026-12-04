@@ -1,3 +1,7 @@
+// import 'package:flutter/cupertino.dart';
+
+
+
 class ProductModel {
   new({
     required this.id,
@@ -5,7 +9,8 @@ class ProductModel {
     required this.name,
     required this.price,
     required this.unit,
-    this.qty = 0,
+    this.qty = 0, required int width, required int height, 
+     
   });
 
   final String id;
@@ -13,5 +18,6 @@ class ProductModel {
   final String name;
   final double price;
   final String unit;
-  double qty;
+  double qty; 
+
 }

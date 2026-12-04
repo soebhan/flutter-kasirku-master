@@ -22,7 +22,7 @@ class HomePage extends StatelessWidget {
             CircleAvatar(
               foregroundImage: AssetImage('assets/images/profile.jpg'),
             ),
-            RegularText.semiBold('Hi, Doni!'),
+            RegularText.semiBold('Hi, Aries Soebhan!'),
           ],
         ),
         actions: [
