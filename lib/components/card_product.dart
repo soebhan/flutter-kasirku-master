@@ -118,7 +118,7 @@ class CardProduct extends StatelessWidget {
                           ),
                         ),
                         onPressed: () {
-                          context.read<CartProvider>().removeFromCart(data);
+                          context.read<CartProvider>().removeFromCart(data.id);
                         },
                         child: Icon(LucideIcons.minus),
                       ),
@@ -134,7 +134,7 @@ class CardProduct extends StatelessWidget {
                           ),
                         ),
                         onPressed: () {
-                          context.read<CartProvider>().addToCart(data);
+                          context.read<CartProvider>().addToCart(data.toCart());
                         },
                         child: Icon(LucideIcons.plus),
                       ),
@@ -145,7 +145,7 @@ class CardProduct extends StatelessWidget {
                   height: 32,
                   child: ElevatedButton(
                     onPressed: () {
-                      context.read<CartProvider>().addToCart(data);
+                      context.read<CartProvider>().addToCart(data.toCart());
                     },
                     style: ElevatedButton.styleFrom(
                       padding: EdgeInsets.zero,

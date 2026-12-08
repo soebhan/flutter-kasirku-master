@@ -1,3 +1,4 @@
+
 import 'package:kasirku/models/product_model.dart';
 import 'package:kasirku/providers/cart_provider.dart';
 import 'package:material_ui/material_ui.dart';
@@ -18,6 +19,7 @@ class CashierPage extends StatefulWidget {
 
 class _CashierPageState extends State<CashierPage> {
   final searchController = TextEditingController();
+
   final List<ProductModel> products = [
     ProductModel(id: 'PRD-001', name: 'Apel Fuji', price: 35000, image: 'assets/images/ApelFuji.png',width :60,height :60, unit: 'Ons'),
     ProductModel(id: 'PRD-002', name: 'Jeruk Medan', price: 28000, image: 'assets/images/JerukMedan.png',width :60,height :60, unit: 'Ons'),
@@ -25,37 +27,7 @@ class _CashierPageState extends State<CashierPage> {
     ProductModel(id: 'PRD-004', name: 'Anggur Merah', price: 65000, image: 'assets/images/AnggurMerah.png',width :60,height :60, unit: 'Ons'),
     ProductModel(id: 'PRD-005', name: 'Semangka', price: 12000, image: 'assets/images/Semangka.png',width :60,height :60, unit: 'Ons'),
     ProductModel(id: 'PRD-006', name: 'Mangga Harum', price: 25000, image: 'assets/images/ManggaHarum.png',width :60,height :60, unit: 'Ons'),
-    /* ProductModel(
-      id: 'PRD-001',
-      image: 'https://ui-avatars.com/api/?name=Buah+Anggur&background=random',
-      name: 'Buah Anggur',
-      price: 5000,
-      unit: 'Ons',
-    ),
-    ProductModel(
-      id: 'PRD-002',
-      image: 'https://ui-avatars.com/api/?name=Buah+Rambutan&background=random',
-      name: 'Buah Rambutan',
-      price: 15000,
-      unit: 'Kg',
-    ),
-    ProductModel(
-      id: 'PRD-003',
-      image: 'https://ui-avatars.com/api/?name=Buah+Mangga&background=random',
-      name: 'Buah Mangga',
-      price: 25000,
-      unit: 'Kg',
-    ),
-    ProductModel(
-      id: 'PRD-004',
-      image: 'https://ui-avatars.com/api/?name=Buah+Nanas&background=random',
-      name: 'Buah Nanas',
-      price: 30000,
-      unit: 'Kg',
-    ),    */
   ];
-
-  //static get image => null;
 
   @override
   Widget build(BuildContext context) {

@@ -10,8 +10,12 @@ void main() {
     ChangeNotifierProvider(
       create: (context) => CartProvider(),
       child: const MainApp(),
+      
     ),
+    
   );
+
+  
 }
 
 class MainApp extends StatelessWidget {
@@ -25,4 +29,6 @@ class MainApp extends StatelessWidget {
       home: LoginPage(),
     );
   }
-}
+
+  }
+

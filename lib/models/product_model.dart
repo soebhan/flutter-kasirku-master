@@ -2,6 +2,8 @@
 
 
 
+import 'package:kasirku/models/cart_item_model.dart';
+
 class ProductModel {
   new({
     required this.id,
@@ -18,6 +20,16 @@ class ProductModel {
   final String name;
   final double price;
   final String unit;
-  double qty; 
+  double qty;
 
+   CartItemModel toCart() {
+    return CartItemModel(
+      id: id,
+      image: image,
+      name: name,
+      price: price,
+      unit: unit,
+      qty: 1,
+    );
+    }
 }
