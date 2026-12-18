@@ -21,12 +21,12 @@ class _CashierPageState extends State<CashierPage> {
   final searchController = TextEditingController();
 
   final List<ProductModel> products = [
-    ProductModel(id: 'PRD-001', name: 'Apel Fuji', price: 35000, image: 'assets/images/ApelFuji.png',width :60,height :60, unit: 'Ons'),
-    ProductModel(id: 'PRD-002', name: 'Jeruk Medan', price: 28000, image: 'assets/images/JerukMedan.png',width :60,height :60, unit: 'Ons'),
-    ProductModel(id: 'PRD-003', name: 'Pisang Cavendis', price: 22000, image: 'assets/images/PisangCavendis.png',width :60,height :60, unit: 'Ons'),
-    ProductModel(id: 'PRD-004', name: 'Anggur Merah', price: 65000, image: 'assets/images/AnggurMerah.png',width :60,height :60, unit: 'Ons'),
-    ProductModel(id: 'PRD-005', name: 'Semangka', price: 12000, image: 'assets/images/Semangka.png',width :60,height :60, unit: 'Ons'),
-    ProductModel(id: 'PRD-006', name: 'Mangga Harum', price: 25000, image: 'assets/images/ManggaHarum.png',width :60,height :60, unit: 'Ons'),
+    ProductModel(id: 'PRD-001', name: 'Apel Fuji', price: 35000, image: 'assets/images/ApelFuji.png',unit: 'Ons'),
+    ProductModel(id: 'PRD-002', name: 'Jeruk Medan', price: 28000, image: 'assets/images/JerukMedan.png',unit: 'Ons'),
+    ProductModel(id: 'PRD-003', name: 'Pisang Cavendis', price: 22000, image: 'assets/images/PisangCavendis.png',unit: 'Ons'),
+    ProductModel(id: 'PRD-004', name: 'Anggur Merah', price: 65000, image: 'assets/images/AnggurMerah.png',unit: 'Ons'),
+    ProductModel(id: 'PRD-005', name: 'Semangka', price: 12000, image: 'assets/images/Semangka.png',unit: 'Ons'),
+    ProductModel(id: 'PRD-006', name: 'Mangga Harum', price: 25000, image: 'assets/images/ManggaHarum.png',unit: 'Ons'),
   ];
 
   @override

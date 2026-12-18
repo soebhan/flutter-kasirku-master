@@ -11,7 +11,7 @@ class ProductModel {
     required this.name,
     required this.price,
     required this.unit,
-    this.qty = 0, required int width, required int height, 
+    this.qty = 0, 
      
   });
 
